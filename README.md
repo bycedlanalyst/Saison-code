@@ -75,6 +75,5 @@ Les missions sont définies dans le tableau `EX` du fichier `index.html`. Chaque
 
 ## Auteur
 
-Cédric Boimin — Power BI Developer, étudiant en MBA Big Data & Intelligence Artificielle (MBA ESG Paris)
-
+Cédric Boimin - Power BI Developer
 Les données utilisées dans l'app sont entièrement fictives.
