@@ -1,4 +1,4 @@
-# Saison Code — Python & SQL
+# Saison Code - Python & SQL
 
 Une app d'entraînement à Python et SQL pensée comme une saison classée de jeu compétitif : chaque mission validée rapporte de l'XP et fait monter en rang, de Recrue à Légende.
 
